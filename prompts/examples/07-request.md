@@ -1,0 +1,1 @@
+Згенеруй оптимізований Multi-stage Dockerfile для Node.js додатка.

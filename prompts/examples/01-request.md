@@ -1,0 +1,1 @@
+Згенеруй Express.js route handler для сутності Recipe з полями title та category.

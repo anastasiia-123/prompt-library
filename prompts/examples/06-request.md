@@ -1,0 +1,1 @@
+Перетвори SQL запит `SELECT * FROM products WHERE price > 500` у синтаксис Prisma Client.

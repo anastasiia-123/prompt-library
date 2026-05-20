@@ -1,0 +1,1 @@
+Знайди code smell у коді: function check(u) { if(u.age > 18) { return true; } else { return false; } }

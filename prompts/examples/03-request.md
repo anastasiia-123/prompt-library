@@ -1,0 +1,1 @@
+Перевірь код на вразливості: app.get('/user', (req, res) => { db.query(req.query.id); });

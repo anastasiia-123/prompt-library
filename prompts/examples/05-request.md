@@ -1,0 +1,1 @@
+Поясни цей код простими словами: app.use('/api/recipes', recipesRouter);

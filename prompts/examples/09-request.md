@@ -1,0 +1,1 @@
+Виправ помилку TS: Property 'status' does not exist on type 'User'.
